@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,464 · **Forks**: 171 · **Open issues**: 387 · **Contributors**: 48
+- **Stars**: 6,466 · **Forks**: 171 · **Open issues**: 387 · **Contributors**: 48
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 3 | 0 | 0 | 1 | 7 |
-| last60d | 2026-10-03 | 1 | 4 | 0 | 0 | 2 | 9 |
-| 90d | 2026-09-03 | 1 | 4 | 0 | 1 | 4 | 11 |
-| last180d | 2026-06-05 | 1 | 8 | 1 | 3 | 4 | 22 |
-| 360d | 2025-12-07 | 5 | 13 | 2 | 9 | 12 | 53 |
-| last720d | 2024-12-12 | 12 | 51 | 2 | 27 | 18 | 212 |
+| 30d | 2026-11-04 | 1 | 3 | 0 | 0 | 1 | 7 |
+| last60d | 2026-10-05 | 1 | 4 | 0 | 0 | 2 | 9 |
+| 90d | 2026-09-05 | 1 | 4 | 0 | 1 | 4 | 11 |
+| last180d | 2026-06-07 | 1 | 8 | 1 | 3 | 4 | 22 |
+| 360d | 2025-12-09 | 5 | 13 | 2 | 9 | 12 | 53 |
+| last720d | 2024-12-14 | 12 | 50 | 2 | 27 | 18 | 209 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for pueue lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:40:32Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:31:16Z._
