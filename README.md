@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,529 · **Forks**: 176 · **Open issues**: 387 · **Contributors**: 48
+- **Stars**: 6,533 · **Forks**: 177 · **Open issues**: 387 · **Contributors**: 48
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 1 | 3 | 1 | 0 | 1 | 7 |
-| 90d | 2026-09-29 | 1 | 4 | 1 | 0 | 3 | 9 |
-| last180d | 2026-07-01 | 1 | 8 | 2 | 3 | 4 | 22 |
-| 360d | 2026-01-02 | 4 | 12 | 2 | 8 | 12 | 47 |
-| last720d | 2025-01-07 | 12 | 48 | 3 | 24 | 18 | 207 |
+| 30d | 2026-11-29 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 1 | 3 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-30 | 1 | 4 | 1 | 0 | 3 | 0 |
+| last180d | 2026-07-02 | 1 | 8 | 2 | 3 | 4 | 0 |
+| 360d | 2026-01-03 | 4 | 12 | 2 | 8 | 12 | 0 |
+| last720d | 2025-01-08 | 12 | 48 | 3 | 24 | 18 | 205 |
 
 ## Release assets
 
@@ -84,6 +84,19 @@ Lowest-scoring checks:
 | [pueued-x86_64-unknown-linux-musl](https://github.com/Nukesor/pueue/releases/download/v4.0.5/pueued-x86_64-unknown-linux-musl) | 2.4 MiB | `native/linux/x64/musl` |
 | [systemd.pueued.service](https://github.com/Nukesor/pueue/releases/download/v4.0.5/systemd.pueued.service) | 340 B | `other` |
 
+## Distribution status
+
+Reported by **74** distros on [repology.org](https://repology.org/project/pueue). **16** are ✅ on the latest upstream release, **50** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `4.0.5` | ✅ latest |
+| Homebrew | `4.0.5` | ✅ latest |
+| Nix unstable | `4.0.5` | ✅ latest |
+| Void | `4.0.1` | ⚠️ outdated |
+| Alpine edge | `4.0.4` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.4.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for pueue lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pueue` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +106,4 @@ Install metadata for pueue lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:26:26Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:11:08Z._
